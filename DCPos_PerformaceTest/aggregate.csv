@@ -1,0 +1,98 @@
+Label,# Samples,Average,Median,90% Line,95% Line,99% Line,Min,Max,Error %,Throughput,Received KB/sec,Sent KB/sec
+316 - /auth/login (),100,128,86,135,148,476,49,3076,0.000%,3.26190,8.48,1.45
+320 - /api/auth-plugin/information/get-boostrap (),100,131,87,122,135,1122,37,1141,0.000%,2.96894,3.44,1.26
+LoginPage,100,259,181,241,560,1227,102,3146,0.000%,2.59572,9.76,2.26
+368 - /api/auth-plugin/auth/login (),100,39,27,43,59,279,7,353,0.000%,2.87728,0.85,1.42
+369 - /api/auth-plugin/auth/login (),100,387,371,448,527,646,237,778,0.000%,2.40518,3.12,1.36
+370 - /api/auth-plugin/information/get-boostrap (),100,28,25,34,41,260,4,269,0.000%,2.34006,0.69,1.19
+371 - /api/auth-plugin/information/get-boostrap (),100,116,87,179,190,554,51,582,0.000%,2.06071,6.47,2.80
+372 - /api/auth-plugin/information/get-boostrap (),100,98,72,161,185,562,51,616,0.000%,1.98484,6.23,2.70
+407 - /api/system/notifications/get-list (),100,13,7,28,29,38,4,51,0.000%,1.95925,0.61,1.01
+408 - /api/auth-plugin/setting/get-setting-for-app?name=App%3ASetting%3AHtmlTemplate.News (),100,15,7,32,37,43,4,275,0.000%,1.75377,0.52,0.96
+409 - /api/auth-plugin/auth/get-config (),100,6,5,9,17,26,4,33,0.000%,1.72170,0.51,0.86
+410 - /api/auth-plugin/setting/get-setting-for-app?name=App%3ASetting%3AHtmlTemplate.UpdatedVersion (),100,12,6,16,27,67,4,384,0.000%,1.95236,0.58,1.09
+411 - /api/auth-plugin/setting/get-setting-for-app?name=App%3ASetting%3AHtmlTemplate.MaintenanceNotice (),100,9,6,17,27,59,4,61,0.000%,2.04057,0.61,1.15
+413 - /api/auth-plugin/setting/get-setting-for-app (),100,49,16,29,35,54,11,3066,0.000%,2.05402,2.44,2.90
+415 - /api/auth-plugin/setting/get-setting-for-app (),100,18,15,28,35,42,10,42,0.000%,2.01386,2.06,2.82
+416 - /api/auth-plugin/auth/get-config (),100,42,40,51,56,71,29,89,0.000%,1.73217,1.17,2.34
+414 - /api/system/notifications/get-list (),100,104,102,118,122,129,86,134,0.000%,1.66950,2.40,2.40
+417 - /api/auth-plugin/setting/get-setting-for-app (),100,17,15,25,29,38,11,47,0.000%,1.65623,0.56,2.34
+Hompage,100,960,903,1240,1371,1546,648,3883,0.000%,.82270,11.79,11.50
+650 - /api/pos/combo-enum/get-tax-percent-by-method?taxCalculationMethod=2&isUsingOtherName=false (),654,129,55,151,631,1269,4,2557,20.948%,.61113,0.18,0.34
+648 - /api/pos/employee/get-combo-options (),517,32,9,41,47,277,3,2679,1.161%,.48461,0.15,0.25
+649 - /api/pos/combo-enum/get-payment-method (),511,43,8,38,45,319,3,3546,0.978%,.47812,0.14,0.24
+652 - /api/pos/product-group/get-paged (),506,17,9,37,43,60,3,100,0.198%,.47183,0.15,0.24
+653 - /api/system/notifications/get-list (),505,20,9,38,46,174,4,292,0.000%,.47193,0.15,0.24
+651 - /api/pos/product-price-list/get-combo-options (),505,24,11,38,46,270,4,1068,0.396%,.47071,0.14,0.24
+655 - /api/pos/stock-inventory/get-combo-options (),503,20,10,36,43,262,4,528,0.199%,.46921,0.14,0.24
+658 - /api/pos/combo-enum/get-payment-method (),502,41,24,48,59,406,10,2188,0.199%,.46852,0.26,0.64
+660 - /api/pos/product-price-list/get-combo-options (),501,31,25,49,55,169,11,414,0.000%,.46774,0.43,0.64
+656 - /api/pos/combo-enum/get-tax-percent-by-method (),501,74,57,87,111,327,38,3752,0.000%,.46791,0.31,0.66
+657 - /api/pos/product-group/get-paged (),501,79,63,93,130,441,37,2110,0.000%,.46677,0.34,0.67
+659 - /api/pos/employee/get-combo-options (),501,114,90,142,170,479,56,3194,0.000%,.46554,0.56,0.65
+664 - /api/pos/shop-bank-account/get-combo-options (),501,30,17,59,94,289,4,1089,0.000%,.46461,0.14,0.24
+665 - /api/pos/system-shop-einvoice/get-combo-options (),501,71,17,50,85,142,4,21025,0.200%,.46386,0.14,0.24
+661 - /api/system/notifications/get-list (),500,136,123,171,202,404,85,1923,0.000%,.46065,0.66,0.66
+663 - /api/pos/shop-setting/get-einvoice-setting-for-shop (),500,30,17,42,60,263,4,3077,0.000%,.45793,0.14,0.24
+662 - /api/pos/stock-inventory/get-combo-options (),499,32,26,49,61,167,10,422,0.000%,.45689,0.28,0.62
+667 - /api/pos/shop-setting/get-all-user-setting (),498,23,16,38,46,278,4,488,0.000%,.45788,0.14,0.23
+666 - /api/pos/shop-setting/get-einvoice-setting-for-shop (),496,63,56,81,92,315,34,510,0.000%,.45540,0.24,0.62
+670 - /api/pos/system-shop-einvoice/get-combo-options (),497,33,24,47,57,288,10,440,0.000%,.45597,0.36,0.62
+671 - /api/pos/shop-setting/get-all-user-setting (),495,64,58,82,91,227,35,465,0.000%,.45324,0.27,0.65
+672 - /api/pos/shop-bank-account/get-combo-options (),490,33,24,48,58,293,10,451,0.000%,.44961,0.32,0.61
+673 - /api/pos/sync-client-database/get-sync-partners (),489,17,14,36,44,56,3,93,0.000%,.45056,0.14,0.24
+675 - /api/pos/sync-client-database/get-sync-partners (),482,68,57,84,98,215,33,2010,0.207%,.44538,1.21,0.63
+676 - /api/pos/sale-invoice/get-products (),477,24,13,42,69,127,4,1394,0.000%,.44283,0.14,0.23
+677 - /api/pos/sale-invoice/get-products (),472,251,225,273,309,601,20,3437,0.424%,.43955,3.75,0.66
+678 - /api/pos/upload-file/get-file/2d4c1d3a-3f4a-d48e-693b-7df3dbd3a036 (),459,99,82,136,169,315,51,2654,0.000%,.43029,6.44,0.21
+685 - /api/pos/upload-file/get-file/ba4b1d3a-92ff-3cad-8a96-4c6659b170bd (),457,97,81,137,168,232,55,1718,0.000%,.43210,6.45,0.21
+686 - /api/pos/upload-file/get-file/bb4b1d3a-812d-37c3-b172-a7c85c411080 (),450,99,82,139,160,231,37,3166,0.444%,.42621,6.34,0.21
+687 - /api/pos/upload-file/get-file/bb4b1d3a-7f4d-96c4-ce65-51d8fa6e04c5 (),439,88,71,107,152,325,47,2911,0.228%,.41870,3.12,0.20
+680 - /api/pos/upload-file/get-file/ba4b1d3a-e320-f03a-7d90-bd8a628fb9d0 (),437,93,79,137,158,351,39,510,0.229%,.41763,8.33,0.20
+682 - /api/pos/upload-file/get-file/ba4b1d3a-a964-19ef-fc2d-3b42db2116a0 (),427,87,70,99,114,395,48,3252,0.703%,.40976,3.08,0.20
+679 - /api/pos/upload-file/get-file/b94b1d3a-11f5-a2cb-c697-f535ebb3a0a0 (),416,96,79,137,168,277,53,1968,0.000%,.40158,6.14,0.20
+691 - /api/pos/upload-file/get-file/bb4b1d3a-71f9-5ad4-91c0-625d88e1f50b (),412,115,80,160,209,459,54,3432,0.243%,.40030,8.45,0.20
+690 - /api/pos/upload-file/get-file/bb4b1d3a-f4d4-9e11-4639-0b9717969856 (),405,100,72,114,175,373,49,3090,0.247%,.39505,4.76,0.19
+689 - /api/pos/upload-file/get-file/bb4b1d3a-5c98-4e29-a971-6634933df6ee (),400,91,72,113,157,354,0,2909,0.750%,.39272,4.29,0.19
+688 - /api/pos/upload-file/get-file/bb4b1d3a-f86e-16fe-e1e7-944e9597a8bc (),391,98,70,105,134,514,0,3427,1.023%,.38460,3.06,0.19
+683 - /api/pos/upload-file/get-file/ba4b1d3a-4543-c1c6-e4c5-6eb694ce7185 (),387,111,80,154,193,503,0,2997,1.292%,.38411,7.12,0.19
+684 - /api/pos/upload-file/get-file/ba4b1d3a-8fdf-1af9-7466-55a48be05ddf (),382,115,79,150,200,479,0,2787,1.047%,.38041,7.02,0.19
+692 - /api/pos/upload-file/get-file/bc4b1d3a-8b2e-56db-4a4e-84747f13e149 (),378,126,82,161,212,1051,0,2403,2.116%,.37641,6.77,0.18
+693 - /api/pos/upload-file/get-file/bc4b1d3a-ad51-c1d9-b312-df5b73f3f679 (),368,114,72,121,208,998,0,3592,2.989%,.36815,3.32,0.18
+694 - /api/pos/upload-file/get-file/bc4b1d3a-a96e-bb7f-ebee-8ac0784be8fa (),356,129,81,167,232,1231,0,2407,2.809%,.42419,9.17,0.20
+695 - /api/pos/upload-file/get-file/bc4b1d3a-8c87-dd70-5417-0f436803404a (),346,130,73,139,241,2938,0,3467,2.312%,.41359,3.67,0.20
+PurchasePage,557,2335,2132,3996,4946,6770,81,21386,39.318%,.47357,87.37,11.35
+705 - /api/pos/customer/get-by-id/147964302239488 (),338,59,10,50,104,1176,0,3443,2.367%,.40248,0.12,0.20
+706 - /api/pos/customer/get-by-id/147964302239488 (),330,123,82,130,169,1100,0,3414,2.121%,.39427,0.44,0.54
+Get Customer Infor,338,183,100,197,384,3105,39,3443,4.438%,.40090,0.56,0.74
+713 - /api/pos/sale-invoice/create (),323,31,10,43,54,264,0,2935,2.167%,.38603,0.13,0.19
+714 - /api/pos/sale-invoice/create (),316,296,212,371,459,1745,0,7963,2.215%,.38137,0.30,3.52
+715 - /api/pos/invoice-helper/print-invoice (),309,39,12,41,66,322,4,3211,1.294%,.37612,0.12,0.19
+716 - /api/pos/sale-invoice/get-inventory-product-current-qty (),305,18,11,38,52,95,1,194,0.984%,.36978,0.12,0.20
+718 - /api/pos/sale-invoice/get-inventory-product-current-qty (),302,88,55,88,129,420,37,3283,0.993%,.36404,0.19,0.54
+719 - /api/pos/sale-invoice/get-by-id/a0Z2YUhlMm5tekhzcG52d2lUNGhRTDN4emsyVWtLWDM0WFNhcjhmVkxzbFlQMW5uRTd4YlVsUzBUV00zS3V0OWRXQnV3ZTc3WHNmci9TdkdPVmxrODRZSE5VanAvK3c4NnEzd2NKd25rUDA9 (),299,78,10,44,71,3187,0,3490,3.344%,.35866,0.11,0.23
+720 - /api/pos/sale-invoice/get-by-id/a0Z2YUhlMm5tekhzcG52d2lUNGhRTDN4emsyVWtLWDM0WFNhcjhmVkxzbFlQMW5uRTd4YlVsUzBUV00zS3V0OWRXQnV3ZTc3WHNmci9TdkdPVmxrODRZSE5VanAvK3c4NnEzd2NKd25rUDA9 (),289,223,185,331,409,939,33,1754,2.076%,.34560,1.29,0.52
+717 - /api/pos/invoice-helper/print-invoice (),283,843,791,1086,1247,3228,0,3609,1.413%,.33821,17.79,0.48
+Checkout,323,1484,1382,1911,2502,5032,30,9433,13.622%,.36694,19.05,5.54
+jp@gc - Stepping Thread Group:690 - /api/pos/upload-file/get-file/bb4b1d3a-f4d4-9e11-4639-0b9717969856 (),3,83,84,90,90,90,76,90,0.000%,1.55602,18.80,0.76
+jp@gc - Stepping Thread Group:686 - /api/pos/upload-file/get-file/bb4b1d3a-812d-37c3-b172-a7c85c411080 (),9,99,90,102,176,176,78,176,0.000%,2.25734,33.74,1.10
+jp@gc - Stepping Thread Group:678 - /api/pos/upload-file/get-file/2d4c1d3a-3f4a-d48e-693b-7df3dbd3a036 (),11,103,98,123,123,152,82,152,0.000%,2.35596,35.25,1.15
+jp@gc - Stepping Thread Group:677 - /api/pos/sale-invoice/get-products (),8,217,217,245,265,265,154,265,0.000%,2.28637,19.59,3.42
+jp@gc - Stepping Thread Group:685 - /api/pos/upload-file/get-file/ba4b1d3a-92ff-3cad-8a96-4c6659b170bd (),8,98,95,107,114,114,83,114,0.000%,1.61193,24.05,0.79
+jp@gc - Stepping Thread Group:676 - /api/pos/sale-invoice/get-products (),6,20,19,25,25,25,15,25,0.000%,1.66528,0.52,0.86
+jp@gc - Stepping Thread Group:672 - /api/pos/shop-bank-account/get-combo-options (),9,78,33,71,388,388,25,388,0.000%,2.09497,1.50,2.85
+jp@gc - Stepping Thread Group:687 - /api/pos/upload-file/get-file/bb4b1d3a-7f4d-96c4-ce65-51d8fa6e04c5 (),10,85,74,93,93,141,70,141,0.000%,2.05634,15.34,1.00
+jp@gc - Stepping Thread Group:670 - /api/pos/system-shop-einvoice/get-combo-options (),3,27,27,34,34,34,20,34,0.000%,1.54242,1.20,2.11
+jp@gc - Stepping Thread Group:671 - /api/pos/shop-setting/get-all-user-setting (),5,55,57,57,64,64,47,64,0.000%,1.06610,0.64,1.54
+jp@gc - Stepping Thread Group:662 - /api/pos/stock-inventory/get-combo-options (),1,30,30,30,30,30,30,30,0.000%,33.33333,20.77,45.35
+jp@gc - Stepping Thread Group:682 - /api/pos/upload-file/get-file/ba4b1d3a-a964-19ef-fc2d-3b42db2116a0 (),7,74,77,82,83,83,64,83,0.000%,2.10463,15.94,1.03
+jp@gc - Stepping Thread Group:673 - /api/pos/sync-client-database/get-sync-partners (),6,27,21,24,69,69,10,69,0.000%,1.60171,0.50,0.84
+jp@gc - Stepping Thread Group:680 - /api/pos/upload-file/get-file/ba4b1d3a-e320-f03a-7d90-bd8a628fb9d0 (),5,114,98,99,185,185,93,185,0.000%,1.33156,26.62,0.65
+jp@gc - Stepping Thread Group:675 - /api/pos/sync-client-database/get-sync-partners (),8,65,61,73,93,93,52,93,0.000%,2.75009,7.46,3.90
+jp@gc - Stepping Thread Group:679 - /api/pos/upload-file/get-file/b94b1d3a-11f5-a2cb-c697-f535ebb3a0a0 (),6,92,88,99,105,105,83,105,0.000%,2.24803,34.38,1.10
+jp@gc - Stepping Thread Group:667 - /api/pos/shop-setting/get-all-user-setting (),2,17,14,21,21,21,14,21,0.000%,.68540,0.20,0.35
+jp@gc - Stepping Thread Group:666 - /api/pos/shop-setting/get-einvoice-setting-for-shop (),4,61,57,79,79,79,51,79,0.000%,1.55945,0.81,2.14
+jp@gc - Stepping Thread Group:689 - /api/pos/upload-file/get-file/bb4b1d3a-5c98-4e29-a971-6634933df6ee (),2,78,75,82,82,82,75,82,0.000%,2.94551,32.37,1.44
+jp@gc - Stepping Thread Group:691 - /api/pos/upload-file/get-file/bb4b1d3a-71f9-5ad4-91c0-625d88e1f50b (),2,91,80,102,102,102,80,102,0.000%,1.96271,41.52,0.96
+jp@gc - Stepping Thread Group:688 - /api/pos/upload-file/get-file/bb4b1d3a-f86e-16fe-e1e7-944e9597a8bc (),1,80,80,80,80,80,80,80,0.000%,12.50000,100.43,6.10
+TOTAL,26342,156,59,204,538,2814,0,21386,2.111%,21.20550,202.57,34.80
